@@ -10,6 +10,17 @@ to the live game and to GitHub; then the owner gets a short report in Hebrew.
 - `python3 tools/docs.py extract <page> work/` gives `work/he.html` and `work/en.html`. Every change goes into BOTH languages.
 - Load and follow the `bushido-regression-test` and `bushido-anticheat-audit` skills (and `bushido-pixel-art` for art) when they are listed.
 
+## 1a. A team of agents (the owner asked to use every tool and agent, and agents of agents)
+Use the Agent tool to work in parallel, each with a narrow brief and the paths it needs (not your conclusions):
+- **Scouts (in parallel, read-only, ~5):** one per area: animation, pixels/art, story and content, characters, game states/UX.
+  Each gets the test copy URL/port, `tools/harness/` and the screenshots folder, plays its area, and returns a ranked list of
+  concrete problems with evidence (screenshot names, code locations). A scout may spawn its own helper agents for a big area.
+- **You** pick the best one or two items (not in IMPROVE_LOG.md) and build them.
+- **Verifier (fresh agent, not anchored on your view):** gets the built test copy and IMPROVE.md section 3, runs every test,
+  looks at screenshots and the fight GIF, and reports pass/fail with evidence. Publish only on its pass.
+- **Anti-cheat auditor (fresh agent):** runs the bushido-anticheat-audit skill on the change when it touches rewards, saves or shared tables.
+Keep at most ~3 browsers running at once across all agents.
+
 ## 1. Look before choosing
 Play it like a player: `python3 tools/docs.py testcopy work art /tmp/t && (cd /tmp/t && python3 -m http.server 8106 &)`, then
 `tools/harness/run.py 8106 he <out>` / `en` (all camp tiles, fights, duel, daily, board, achievements, screenshots) and
