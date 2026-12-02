@@ -1,0 +1,676 @@
+{
+ "_note": "All coords in full-size art pixels. wpn pivot = grip (between the hands) inside <id>_wpn.png; pivot_in_idle/offset_in_idle place the layer over <id>_idle.webp; angle_deg = blade direction (butt->tip) in idle, image coords (y down). New hurt/wind/down frames keep the idle height and baseline; where wider than idle they are padded equally on both sides, so they align with idle when anchored bottom-centre (extra_each_side = px added per side).",
+ "musashi": {
+  "file": "art/musashi_wpn.png",
+  "size": [
+   192,
+   136
+  ],
+  "pivot": [
+   22.0,
+   102.0
+  ],
+  "pivot_in_idle": [
+   256.0,
+   224.0
+  ],
+  "offset_in_idle": [
+   234,
+   122
+  ],
+  "tip_in_idle": [
+   425.2,
+   125.6
+  ],
+  "butt_in_idle": [
+   241.7,
+   248.5
+  ],
+  "angle_deg": -33.8,
+  "hands_in_idle": [
+   [
+    256,
+    224,
+    18
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     454,
+     520
+    ],
+    "extra_each_side": 14.0
+   },
+   "hurt": {
+    "size": [
+     494,
+     520
+    ],
+    "extra_each_side": 34.0
+   },
+   "down": {
+    "size": [
+     544,
+     520
+    ],
+    "extra_each_side": 59.0
+   }
+  }
+ },
+ "kojiro": {
+  "file": "art/kojiro_wpn.png",
+  "size": [
+   532,
+   112
+  ],
+  "pivot": [
+   79.0,
+   87.0
+  ],
+  "pivot_in_idle": [
+   285.0,
+   243.0
+  ],
+  "offset_in_idle": [
+   206,
+   156
+  ],
+  "tip_in_idle": [
+   740.7,
+   160.5
+  ],
+  "butt_in_idle": [
+   212.7,
+   260.0
+  ],
+  "angle_deg": -10.7,
+  "hands_in_idle": [
+   [
+    250,
+    244,
+    20
+   ],
+   [
+    320,
+    242,
+    20
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     739,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "hurt": {
+    "size": [
+     739,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "down": {
+    "size": [
+     740,
+     520
+    ],
+    "extra_each_side": 0.5
+   }
+  }
+ },
+ "tomoe": {
+  "file": "art/tomoe_wpn.png",
+  "size": [
+   722,
+   184
+  ],
+  "pivot": [
+   270.0,
+   124.0
+  ],
+  "pivot_in_idle": [
+   270.0,
+   234.0
+  ],
+  "offset_in_idle": [
+   0,
+   110
+  ],
+  "tip_in_idle": [
+   720.1,
+   114.9
+  ],
+  "butt_in_idle": [
+   1.3,
+   279.9
+  ],
+  "angle_deg": -12.9,
+  "hands_in_idle": [
+   [
+    140,
+    258,
+    16
+   ],
+   [
+    400,
+    210,
+    18
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     738,
+     520
+    ],
+    "extra_each_side": 8.0
+   },
+   "hurt": {
+    "size": [
+     754,
+     520
+    ],
+    "extra_each_side": 16.0
+   },
+   "down": {
+    "size": [
+     768,
+     520
+    ],
+    "extra_each_side": 23.0
+   }
+  }
+ },
+ "benkei": {
+  "file": "art/benkei_wpn.png",
+  "size": [
+   666,
+   352
+  ],
+  "pivot": [
+   261.0,
+   248.0
+  ],
+  "pivot_in_idle": [
+   265.0,
+   248.0
+  ],
+  "offset_in_idle": [
+   4,
+   0
+  ],
+  "tip_in_idle": [
+   662.4,
+   0.2
+  ],
+  "butt_in_idle": [
+   6.3,
+   343.0
+  ],
+  "angle_deg": -27.6,
+  "hands_in_idle": [
+   [
+    150,
+    296,
+    22
+   ],
+   [
+    380,
+    200,
+    22
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     740,
+     520
+    ],
+    "extra_each_side": 34.5
+   },
+   "hurt": {
+    "size": [
+     712,
+     520
+    ],
+    "extra_each_side": 20.5
+   }
+  }
+ },
+ "masamune": {
+  "file": "art/masamune_wpn.png",
+  "size": [
+   360,
+   124
+  ],
+  "pivot": [
+   36.0,
+   96.0
+  ],
+  "pivot_in_idle": [
+   280.0,
+   274.0
+  ],
+  "offset_in_idle": [
+   244,
+   178
+  ],
+  "tip_in_idle": [
+   605.4,
+   183.2
+  ],
+  "butt_in_idle": [
+   251.6,
+   292.8
+  ],
+  "angle_deg": -17.2,
+  "hands_in_idle": [
+   [
+    280,
+    274,
+    22
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     604,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "hurt": {
+    "size": [
+     604,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "down": {
+    "size": [
+     604,
+     520
+    ],
+    "extra_each_side": 0.0
+   }
+  }
+ },
+ "tadakatsu": {
+  "file": "art/tadakatsu_wpn.png",
+  "size": [
+   670,
+   156
+  ],
+  "pivot": [
+   222.0,
+   27.0
+  ],
+  "pivot_in_idle": [
+   222.0,
+   265.0
+  ],
+  "offset_in_idle": [
+   0,
+   238
+  ],
+  "tip_in_idle": [
+   663.8,
+   324.0
+  ],
+  "butt_in_idle": [
+   -0.7,
+   248.0
+  ],
+  "angle_deg": 6.5,
+  "hands_in_idle": [
+   [
+    114,
+    250,
+    16
+   ],
+   [
+    330,
+    280,
+    20
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     712,
+     520
+    ],
+    "extra_each_side": 20.5
+   },
+   "hurt": {
+    "size": [
+     704,
+     520
+    ],
+    "extra_each_side": 16.5
+   },
+   "down": {
+    "size": [
+     700,
+     520
+    ],
+    "extra_each_side": 14.5
+   }
+  }
+ },
+ "yukimura": {
+  "file": "art/yukimura_wpn.png",
+  "size": [
+   668,
+   190
+  ],
+  "pivot": [
+   245.0,
+   64.0
+  ],
+  "pivot_in_idle": [
+   245.0,
+   258.0
+  ],
+  "offset_in_idle": [
+   0,
+   194
+  ],
+  "tip_in_idle": [
+   643.7,
+   290.0
+  ],
+  "butt_in_idle": [
+   -0.8,
+   244.0
+  ],
+  "angle_deg": 4.1,
+  "hands_in_idle": [
+   [
+    150,
+    250,
+    18
+   ],
+   [
+    340,
+    266,
+    20
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     706,
+     520
+    ],
+    "extra_each_side": 18.5
+   },
+   "hurt": {
+    "size": [
+     698,
+     520
+    ],
+    "extra_each_side": 14.5
+   },
+   "down": {
+    "size": [
+     696,
+     520
+    ],
+    "extra_each_side": 13.5
+   }
+  }
+ },
+ "yoshitsune": {
+  "file": "art/yoshitsune_wpn.png",
+  "size": [
+   380,
+   146
+  ],
+  "pivot": [
+   40.0,
+   124.0
+  ],
+  "pivot_in_idle": [
+   326.0,
+   250.0
+  ],
+  "offset_in_idle": [
+   286,
+   126
+  ],
+  "tip_in_idle": [
+   672.0,
+   124.5
+  ],
+  "butt_in_idle": [
+   292.3,
+   262.8
+  ],
+  "angle_deg": -20.0,
+  "hands_in_idle": [
+   [
+    326,
+    250,
+    20
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     674,
+     520
+    ],
+    "extra_each_side": 4.0
+   },
+   "hurt": {
+    "size": [
+     686,
+     520
+    ],
+    "extra_each_side": 10.0
+   }
+  }
+ },
+ "kenshin": {
+  "file": "art/kenshin_wpn.png",
+  "size": [
+   262,
+   60
+  ],
+  "pivot": [
+   44.0,
+   48.0
+  ],
+  "pivot_in_idle": [
+   300.0,
+   260.0
+  ],
+  "offset_in_idle": [
+   256,
+   212
+  ],
+  "tip_in_idle": [
+   513.6,
+   218.8
+  ],
+  "butt_in_idle": [
+   277.3,
+   254.3
+  ],
+  "angle_deg": -8.5,
+  "hands_in_idle": [
+   [
+    300,
+    260,
+    20
+   ]
+  ],
+  "frames": {
+   "wind": {
+    "size": [
+     522,
+     520
+    ],
+    "extra_each_side": 2.0
+   },
+   "hurt": {
+    "size": [
+     522,
+     520
+    ],
+    "extra_each_side": 2.0
+   },
+   "down": {
+    "size": [
+     544,
+     520
+    ],
+    "extra_each_side": 13.0
+   }
+  }
+ },
+ "ronin": {
+  "frames": {
+   "wind": {
+    "size": [
+     361,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "hurt": {
+    "size": [
+     361,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "down": {
+    "size": [
+     544,
+     520
+    ],
+    "extra_each_side": 91.5
+   }
+  }
+ },
+ "ronin2": {
+  "frames": {
+   "wind": {
+    "size": [
+     398,
+     520
+    ],
+    "extra_each_side": 10.5
+   },
+   "hurt": {
+    "size": [
+     430,
+     520
+    ],
+    "extra_each_side": 26.5
+   }
+  }
+ },
+ "guard": {
+  "frames": {
+   "wind": {
+    "size": [
+     389,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "hurt": {
+    "size": [
+     389,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "down": {
+    "size": [
+     544,
+     520
+    ],
+    "extra_each_side": 77.5
+   }
+  }
+ },
+ "shingen": {
+  "frames": {
+   "wind": {
+    "size": [
+     502,
+     520
+    ],
+    "extra_each_side": 22.0
+   },
+   "hurt": {
+    "size": [
+     558,
+     520
+    ],
+    "extra_each_side": 50.0
+   }
+  }
+ },
+ "nobunaga": {
+  "frames": {
+   "wind": {
+    "size": [
+     490,
+     520
+    ],
+    "extra_each_side": 0.0
+   },
+   "hurt": {
+    "size": [
+     490,
+     520
+    ],
+    "extra_each_side": 0.0
+   }
+  }
+ },
+ "oni_red": {
+  "frames": {
+   "wind": {
+    "size": [
+     556,
+     520
+    ],
+    "extra_each_side": 2.0
+   },
+   "hurt": {
+    "size": [
+     564,
+     520
+    ],
+    "extra_each_side": 6.0
+   }
+  }
+ },
+ "oni_blue": {
+  "frames": {
+   "wind": {
+    "size": [
+     624,
+     520
+    ],
+    "extra_each_side": 6.0
+   },
+   "hurt": {
+    "size": [
+     636,
+     520
+    ],
+    "extra_each_side": 12.0
+   }
+  }
+ }
+}
