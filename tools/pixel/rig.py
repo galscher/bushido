@@ -16,8 +16,10 @@ instead, animated by slicing (see the runtime).
 import sys, os, glob, json
 from PIL import Image, ImageDraw
 
-WAVE = {'orochi', 'omukade', 'kamaitachi'}
-CRAWL = {'tsuchigumo', 'ushioni', 'nue'}
+WAVE = {'orochi', 'omukade'}
+CRAWL = {'tsuchigumo', 'ushioni', 'nue', 'kamaitachi'}
+# robes, hakama, loincloths: the legs may swing only a little, or the cloth tears
+SKIRT = {'kojiro', 'ronin2', 'musashi', 'tengu', 'yukionna', 'tamamo', 'jorogumo', 'benkei', 'raijin', 'oni_blue', 'oni_red', 'shuten', 'tomoe', 'gasha', 'fujin'}
 
 
 def runs(row, minw):
@@ -100,8 +102,11 @@ def main():
             continue
         kind = 'wave' if cid in WAVE else 'crawl' if cid in CRAWL else 'biped'
         r = rig_one(p)
+        if r and kind == 'biped' and not (.55 <= r['hipY'] <= .82 and abs(r['crotchX'] - .5) <= .2):
+            print('  no leg cut (body mode):', n, r['hipY'], r['crotchX']); r = {'kind': 'body'}; kind = 'body'
         if r:
-            r['kind'] = kind
+            r.setdefault('kind', kind)
+            if r['kind'] == 'biped': r['lim'] = 6 if cid in SKIRT else 10
             rig.setdefault(cid, {})[pose] = r
     json.dump(rig, open(out, 'w'), indent=0)
     print(len(rig), 'fighters rigged ->', out)
