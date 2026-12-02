@@ -1,0 +1,84 @@
+{
+ "musashi": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/musashi_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/musashi_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/musashi_down.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/musashi_wpn.png"
+ },
+ "kojiro": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/kojiro_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/kojiro_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/kojiro_down.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/kojiro_wpn.png"
+ },
+ "tomoe": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/tomoe_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/tomoe_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/tomoe_down.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/tomoe_wpn.png"
+ },
+ "benkei": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/benkei_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/benkei_hurt.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/benkei_wpn.png"
+ },
+ "masamune": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/masamune_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/masamune_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/masamune_down.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/masamune_wpn.png"
+ },
+ "tadakatsu": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/tadakatsu_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/tadakatsu_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/tadakatsu_down.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/tadakatsu_wpn.png"
+ },
+ "yoshitsune": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/yoshitsune_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/yoshitsune_hurt.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/yoshitsune_wpn.png"
+ },
+ "yukimura": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/yukimura_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/yukimura_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/yukimura_down.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/yukimura_wpn.png"
+ },
+ "ronin": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/ronin_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/ronin_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/ronin_down.webp"
+ },
+ "ronin2": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/ronin2_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/ronin2_hurt.webp"
+ },
+ "guard": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/guard_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/guard_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/guard_down.webp"
+ },
+ "kenshin": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/kenshin_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/kenshin_hurt.webp",
+  "down": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/kenshin_down.webp",
+  "wpn": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/kenshin_wpn.png"
+ },
+ "shingen": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/shingen_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/shingen_hurt.webp"
+ },
+ "nobunaga": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/nobunaga_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/nobunaga_hurt.webp"
+ },
+ "oni_red": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/oni_red_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/oni_red_hurt.webp"
+ },
+ "oni_blue": {
+  "wind": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/oni_blue_wind.webp",
+  "hurt": "/tmp/claude-0/-home-claude-bushido/ad9b1cb1-66a6-5133-a4f1-c322260c0127/scratchpad/r2/newart/oni_blue_hurt.webp"
+ }
+}
