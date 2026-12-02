@@ -33,6 +33,14 @@ Pick ONE or TWO improvements a player would notice, for example:
 - game states: a dead end, a screen with nothing to do, an unclear goal, a confusing button.
 Keep a log in the repo (tools/IMPROVE_LOG.md): date, what changed, why. Never repeat an item already in the log.
 
+## 1b. Where the current code lives
+`tools/inject/*.js` are the source of the blocks already in the game (人形 puppet, 運 fortune, 助太刀, 画素 pixel grid, 声 voices,
+道案内 first steps), `tools/inject/px_css.html` the #px-art style, `tools/pixel/rig.json` the PUP_RIG data. To change one, edit the
+block inside work/he.html and work/en.html directly (search its marker comment) and keep these copies in sync.
+Lesson learned: many game functions are redefined later in the file (drawBubbles, endFight, startFight...). Always find the LAST
+definition (or wrapper chain) before patching, and insert wrappers in a scope where the wrapped name is visible (test: no
+ReferenceError at load).
+
 ## 2. Rules for a change
 - Small and self-contained, inserted as a clearly commented block (like the 人形 / 運 / 助太刀 / 画素 blocks), Hebrew and English texts.
 - Respect `prefers-reduced-motion` and the frame-rate guard `PQ` for anything heavy.

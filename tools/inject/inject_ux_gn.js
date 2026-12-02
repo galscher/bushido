@@ -1,0 +1,2 @@
+{const o=gNext;gNext=function(){try{if((S.lossStreak||0)<2){const g=gateNow();if(g){const L=TX('he','en')==='he'?0:1,t=(g.t&&g.t[L])||(g.n&&g.n[L])||(typeof g.t==='string'?g.t:'');
+ return[TX('האלוף הבא ממתין מאחורי שער','The next champion waits behind a gate'),(t?t+'. ':'')+TX('קודם תעבור את השער, ואז הקרב.','Pass the gate first, then the fight.'),()=>gateShow(g),TX('לשער','To the gate')]}}}catch(e){}return o.apply(this,arguments)}}

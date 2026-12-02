@@ -1,0 +1,16 @@
+<style id="px-art">img[src*="art/"]{image-rendering:pixelated}
+/* 生 (pixel-true: whole-pixel steps only, no scaling or rotation that would make pixels shimmer) every painted thing in the interface breathes a little: beasts float, horses shift, ships rock, soldiers sway, steel catches the light, faces breathe */
+@keyframes pxFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes pxBreath{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes pxRock{0%,100%{transform:translate(0,0)}25%{transform:translate(-1px,-1px)}50%{transform:translate(0,-2px)}75%{transform:translate(1px,-1px)}}
+@keyframes pxSway{0%,100%{transform:translateX(0)}50%{transform:translateX(1px)}}
+@keyframes pxShift{0%,100%{transform:translateY(0)}50%{transform:translateY(-1px)}}
+@keyframes pxGlint{0%,86%,100%{filter:brightness(1)}90%{filter:brightness(1.35) saturate(1.15)}94%{filter:brightness(1.08)}}
+img[src*="art/i_b_"]{animation:pxFloat 3.2s steps(4,jump-none) infinite}
+img[src*="art/i_h_"]{animation:pxShift 2.6s ease-in-out infinite;transform-origin:50% 100%}
+img[src*="art/i_s_"]{animation:pxRock 4.2s ease-in-out infinite;transform-origin:50% 80%}
+img[src*="art/i_u_"]{animation:pxSway 2.8s ease-in-out infinite;transform-origin:50% 100%}
+img[src*="art/i_w_"],img[src*="art/i_a_"],img[src*="art/i_k_"]{animation:pxGlint 5.5s ease-in-out infinite}
+img[src*="_por.webp"]{animation:pxBreath 3.6s steps(3,jump-none) infinite}
+img[src*="art/"]:nth-of-type(2n){animation-delay:-1.3s}img[src*="art/"]:nth-of-type(3n){animation-delay:-2.1s}
+@media (prefers-reduced-motion:reduce){img[src*="art/"]{animation:none!important}}</style>
