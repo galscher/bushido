@@ -1,3 +1,4 @@
 # Improvement log
 
 - 2026-12-02 · Pixel art for all 179 sprites (2-px grid, 96 colours, sel-out); limb-by-limb puppet animation with follow-through, breath by health, idle fidgets, victor's bearing; fortune layer (crit range, foe tempers, lucky finds, estate events, gifted/frail heirs); 助太刀 companion; arena world at 800x500, pixel embers, wind-blown grass, camp scenes at 2x grid; living UI art; full fish scales. (PR #1)
+- 2026-12-02 (run 2) · Champion gates: the forge gates (鍛) sent the player to the workshop, which cannot raise the forge level, so the gate could not be cleared from its own button; they now open the smithy's weapon tab, the armor gate (甲) opens the armor tab, and the "preparing the art" splash no longer shows over the gate dialog. Also synced to GitHub the art and game changes another chat published earlier today (pixel-true UI breathing, rig 'body' frames, Orochi/icon magenta cleanup, foe voices 声, first-step guide 道案内).
