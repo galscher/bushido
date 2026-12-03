@@ -56,6 +56,16 @@ ReferenceError at load).
 - `fps.py 8106` against the previous build (4x CPU throttle): no meaningful drop.
 - Run at most ~3 browsers at once; rerun anything that looks short.
 
+## 3b. Resolution and proportion audit (every run, owner's request)
+- Viewports: 360x740, 390x844, 430x932 (phones, deviceScaleFactor 2 and 3) and 1280x800 (desktop), Hebrew and English.
+- Pixel art must be drawn at whole-number scales of its grid: check computed sizes of `img[src*="art/"]` and of pixelated canvases
+  (canvas.width vs clientWidth*devicePixelRatio). Flag `image-rendering:auto` on pixel art, fractional scales that double every
+  Nth row/column, CSS transforms that scale or rotate pixel art (shimmer), and blurry upscales.
+- Proportions: fighter heights vs each other and the arena (a boss bigger than a ronin, a ronin not taller than a torii), items vs
+  their frames, buildings vs people in camp scenes; nothing stretched (aspect ratio of every art image = its natural ratio), cropped,
+  overlapping, cut off at the screen edge, or text overflowing; RTL order right in Hebrew.
+- Save evidence (screenshot per viewport per screen) and list each issue with the selector or code location before fixing it.
+
 ## 4. Publish
 - `python3 tools/docs.py pack <page> work out.html` (refuses a test copy), publish `out.html` to the artifact URL with a short `label`,
   plus changed `art/` files via `files` (root = the art folder's parent). If the publish is refused for a newer version, re-read, re-apply, re-test.
