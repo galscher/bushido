@@ -9,7 +9,7 @@ async def main(port,lang,hero,won,lost,out):
     async with async_playwright() as p:
         b=await p.chromium.launch();c=await b.new_context(viewport={'width':360,'height':740},device_scale_factor=2)
         await c.add_init_script(path=H+'/mock.js')
-        await c.add_init_script(f"try{{localStorage.setItem('bushido-lang','{lang}');localStorage.setItem('bushido-clips','0');localStorage.setItem('bushido-xvhelp','1')}}catch(e){{}}")
+        await c.add_init_script(f"try{{localStorage.setItem('bushido-lang','{lang}');localStorage.setItem('bushido-clips','0');localStorage.setItem('bushido-xvhelp',JSON.stringify({{duel:1,daily:1,tourney:1}}))}}catch(e){{}}")
         pg=await c.new_page();pg.on('pageerror',lambda e:errs.append('PE '+str(e)))
         async def ev(js,arg=None):
             try:return await asyncio.wait_for(pg.evaluate(js,arg),12)
